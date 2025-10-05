@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+<body>
+    <div class="p-10 h-screen w-full bg-zinc-900 text-white">
+        <div class="pb-10">
+            <a class="text-blue-500 text-2xl" href="/read">User list</a>
+        </div>
+        <form action="/update/<%= specuser._id %>" method="post">
+            <input class="px-3 py-2 border border-white bg-transparent rounded " type="text" placeholder="name" name="name" value="<%= specuser.name %>">
+            <input class="px-3 py-2 border border-white bg-transparent rounded " type="email" placeholder="email" name="email" value="<%= specuser.email %>">
+            <input class="px-3 py-2 border border-white bg-transparent rounded " type="text" placeholder="image url" name="image" value="<%= specuser.image %>">
+            <input class="bg-yellow-600 px-3 py-2 rounded-lg" type="submit" value="Update User">
+        </form>
+    </div>
+</body>
+</html>
